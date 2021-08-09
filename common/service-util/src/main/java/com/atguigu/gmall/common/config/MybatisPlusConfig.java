@@ -14,6 +14,10 @@ import org.springframework.transaction.annotation.EnableTransactionManagement;
 @Configuration
 @MapperScan("com.atguigu.gmall.*.mapper")
 public class MybatisPlusConfig {
+    public MybatisPlusConfig(){
+        System.out.println("MybatisPlusConfig.启动......");
+    }
+
 
     /**
      * 分页插件

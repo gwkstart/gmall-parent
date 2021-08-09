@@ -1,0 +1,16 @@
+spring:
+  cloud:
+    gateway:
+      globalcors:
+        cors-configurations:
+          '[/**]':
+            allowedOrigins: "*"
+            allowedMethods: "*"
+            allowedHeaders: "*"  #允许复杂请求跨域
+            allowCredentials: true  #允许跨域带cookie
+
+      routes:
+        - id: admin-product
+          uri: lb://service-product
+          predicates:
+            - Path=/admin/product/**
