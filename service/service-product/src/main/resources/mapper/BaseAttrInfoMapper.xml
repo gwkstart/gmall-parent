@@ -2,11 +2,12 @@
 <!DOCTYPE mapper SYSTEM "http://mybatis.org/dtd/mybatis-3-mapper.dtd" >
 <!--namespace 定义接口的全路径-->
 <mapper namespace="com.atguigu.gmall.product.mapper.BaseAttrInfoMapper">
-    <resultMap id="baseAttrInfoAndvalue" type="com.atguigu.gmall.model.product.BaseAttrInfo">
+    <resultMap id="baseAttrInfoAndValue" type="com.atguigu.gmall.model.product.BaseAttrInfo">
         <id property="id" column="id"></id>
         <result property="attrName" column="attr_name"></result>
         <result property="categoryId" column="category_id"></result>
         <result property="categoryLevel" column="category_level"></result>
+
         <collection property="attrValueList" ofType="com.atguigu.gmall.model.product.BaseAttrValue">
             <id property="id" column="bav_id"></id>
             <result property="valueName" column="value_name"></result>
@@ -17,7 +18,7 @@
     #{}: 预编译+占位符，没有SQL注入风险
     ${}: 拼串，有SQL注入风险
     -->
-    <select id="getAttrInfoList" resultMap="baseAttrInfoAndvalue">
+    <select id="getAttrInfoList" resultMap="baseAttrInfoAndValue">
             select bai.*,bav.id bav_id,bav.value_name,bav.attr_id from base_attr_info bai
             left JOIN base_attr_value bav  ON bai.id = bav.attr_id
             <where>

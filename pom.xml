@@ -10,6 +10,7 @@
         <module>model</module>
         <module>api-gateway</module>
         <module>api-gateway</module>
+        <module>code-generator</module>
     </modules>
 
 

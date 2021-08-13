@@ -20,7 +20,7 @@ import java.util.List;
  */
 @RequestMapping("/admin/product")
 @RestController
-public class ProductAdminController {
+public class CategoryAdminController {
     @Autowired
     CategoryService categoryService;
 

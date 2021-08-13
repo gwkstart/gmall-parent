@@ -17,6 +17,12 @@
     <description>service-product</description>
 
     <dependencies>
+        <!--操作minio服务器-->
+        <dependency>
+            <groupId>io.minio</groupId>
+            <artifactId>minio</artifactId>
+            <version>7.0.2</version>
+        </dependency>
     </dependencies>
 
 

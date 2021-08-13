@@ -1,32 +1,31 @@
 package com.atguigu.gmall.model.product;
 
 import com.atguigu.gmall.model.base.BaseEntity;
-import com.baomidou.mybatisplus.annotation.TableField;
-import com.baomidou.mybatisplus.annotation.TableName;
 import io.swagger.annotations.ApiModel;
 import io.swagger.annotations.ApiModelProperty;
 import lombok.Data;
+import lombok.EqualsAndHashCode;
 
 /**
  * <p>
- * BaseTrademark
+ * 品牌表
  * </p>
  *
+ * @author lfy
+ * @since 2021-08-13
  */
 @Data
-@ApiModel(description = "商标品牌")
-@TableName("base_trademark")
+@EqualsAndHashCode(callSuper = true)
+@ApiModel(value="BaseTrademark对象", description="品牌表")
 public class BaseTrademark extends BaseEntity {
-	
-	private static final long serialVersionUID = 1L;
-	
-	@ApiModelProperty(value = "属性值")
-	@TableField("tm_name")
-	private String tmName;
 
-	@ApiModelProperty(value = "品牌logo的图片路径")
-	@TableField("logo_url")
-	private String logoUrl;
+    private static final long serialVersionUID = 1L;
+
+    @ApiModelProperty(value = "属性值")
+    private String tmName;
+
+    @ApiModelProperty(value = "品牌logo的图片路径")
+    private String logoUrl;
+
 
 }
-

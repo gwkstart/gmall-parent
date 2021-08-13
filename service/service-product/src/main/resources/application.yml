@@ -8,3 +8,15 @@ spring:
     password: root
     driver-class-name: com.mysql.jdbc.Driver
 
+    zipkin:
+      base-url: http://192.168.13.208:9411/
+      sender:
+        type: web
+
+minio:
+  url: http://192.168.13.208:9000
+  accessKey: gmall-oss
+  secretKey: gmall123
+  defaultBucket: gmall
+
+
