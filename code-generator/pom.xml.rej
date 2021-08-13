@@ -1,0 +1,53 @@
+diff a/code-generator/pom.xml b/code-generator/pom.xml	(rejected hunks)
+@@ -0,0 +1,50 @@
++<?xml version="1.0" encoding="UTF-8"?>
++<project xmlns="http://maven.apache.org/POM/4.0.0"
++         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
++         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
++    <parent>
++        <artifactId>gamll-parent</artifactId>
++        <groupId>com.atguigu.gmall</groupId>
++        <version>1.0-SNAPSHOT</version>
++    </parent>
++    <modelVersion>4.0.0</modelVersion>
++
++    <artifactId>code-generator</artifactId>
++    <dependencies>
++        <dependency>
++            <groupId>com.baomidou</groupId>
++            <artifactId>mybatis-plus-generator</artifactId>
++            <version>3.4.1</version>
++        </dependency>
++
++        <!--        &lt;!&ndash; https://mvnrepository.com/artifact/org.apache.velocity/velocity-engine-core &ndash;&gt;-->
++        <!--        <dependency>-->
++        <!--            <groupId>org.apache.velocity</groupId>-->
++        <!--            <artifactId>velocity-engine-core</artifactId>-->
++        <!--            <version>2.3</version>-->
++        <!--        </dependency>-->
++        <!-- https://mvnrepository.com/artifact/org.freemarker/freemarker -->
++        <dependency>
++            <groupId>org.freemarker</groupId>
++            <artifactId>freemarker</artifactId>
++            <version>2.3.31</version>
++        </dependency>
++
++
++        <!-- https://mvnrepository.com/artifact/org.slf4j/slf4j-api -->
++        <dependency>
++            <groupId>org.slf4j</groupId>
++            <artifactId>slf4j-api</artifactId>
++            <version>1.7.32</version>
++        </dependency>
++
++
++        <!-- https://mvnrepository.com/artifact/mysql/mysql-connector-java -->
++        <dependency>
++            <groupId>mysql</groupId>
++            <artifactId>mysql-connector-java</artifactId>
++            <version>5.1.49</version>
++        </dependency>
++    </dependencies>
++
++</project>
+\ No newline at end of file
