@@ -16,6 +16,10 @@ import java.util.List;
  * @author gwk
  * @create 2021 -08 -10 1:24
  */
+
+/**
+ * 修改平台属性
+ */
 @Slf4j
 @RequestMapping("/admin/product")
 @RestController
