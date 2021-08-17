@@ -1,0 +1,651 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="a283cca4-db9a-463b-82c1-cb578018ca1b" name="Default Changelist" comment="">
+      <change beforePath="$PROJECT_DIR$/code-generator/pom.xml.rej" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/model/src/main/java/com/atguigu/gmall/model/product/SkuInfo.java" beforeDir="false" afterPath="$PROJECT_DIR$/model/src/main/java/com/atguigu/gmall/model/product/SkuInfo.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CompilerWorkspaceConfiguration">
+    <option name="MAKE_PROJECT_ON_SAVE" value="true" />
+    <option name="PARALLEL_COMPILATION" value="true" />
+  </component>
+  <component name="DatabaseView">
+    <option name="SHOW_INTERMEDIATE" value="true" />
+    <option name="GROUP_DATA_SOURCES" value="true" />
+    <option name="GROUP_SCHEMA" value="true" />
+    <option name="GROUP_CONTENTS" value="false" />
+    <option name="SORT_POSITIONED" value="false" />
+    <option name="SHOW_EMPTY_GROUPS" value="false" />
+    <option name="AUTO_SCROLL_FROM_SOURCE" value="false" />
+    <option name="HIDDEN_KINDS">
+      <set />
+    </option>
+    <expand>
+      <path>
+        <item name="Database" type="3277223f:DatabaseStructure$DbRootGroup" />
+        <item name="@gmall" type="feb32156:DbDataSourceImpl" />
+      </path>
+      <path>
+        <item name="Database" type="3277223f:DatabaseStructure$DbRootGroup" />
+        <item name="@gmall" type="feb32156:DbDataSourceImpl" />
+        <item name="schemas" type="d4e8921:DatabaseStructure$FamilyGroup" />
+      </path>
+      <path>
+        <item name="Database" type="3277223f:DatabaseStructure$DbRootGroup" />
+        <item name="@gmall" type="feb32156:DbDataSourceImpl" />
+        <item name="schemas" type="d4e8921:DatabaseStructure$FamilyGroup" />
+        <item name="gmall_product: schema" type="76f4a085:MysqlImplModel$Schema" />
+      </path>
+      <path>
+        <item name="Database" type="3277223f:DatabaseStructure$DbRootGroup" />
+        <item name="@gmall" type="feb32156:DbDataSourceImpl" />
+        <item name="schemas" type="d4e8921:DatabaseStructure$FamilyGroup" />
+        <item name="gmall_product: schema" type="76f4a085:MysqlImplModel$Schema" />
+        <item name="tables" type="d4e8921:DatabaseStructure$FamilyGroup" />
+      </path>
+      <path>
+        <item name="Database" type="3277223f:DatabaseStructure$DbRootGroup" />
+        <item name="@gmall" type="feb32156:DbDataSourceImpl" />
+        <item name="schemas" type="d4e8921:DatabaseStructure$FamilyGroup" />
+        <item name="gmall_product: schema" type="76f4a085:MysqlImplModel$Schema" />
+        <item name="tables" type="d4e8921:DatabaseStructure$FamilyGroup" />
+        <item name="sku_image: table" type="285a2a93:MysqlImplModel$Table" />
+      </path>
+      <path>
+        <item name="Database" type="3277223f:DatabaseStructure$DbRootGroup" />
+        <item name="@gmall" type="feb32156:DbDataSourceImpl" />
+        <item name="schemas" type="d4e8921:DatabaseStructure$FamilyGroup" />
+        <item name="gmall_product: schema" type="76f4a085:MysqlImplModel$Schema" />
+        <item name="tables" type="d4e8921:DatabaseStructure$FamilyGroup" />
+        <item name="sku_info: table" type="285a2a93:MysqlImplModel$Table" />
+      </path>
+      <path>
+        <item name="Database" type="3277223f:DatabaseStructure$DbRootGroup" />
+        <item name="@gmall" type="feb32156:DbDataSourceImpl" />
+        <item name="schemas" type="d4e8921:DatabaseStructure$FamilyGroup" />
+        <item name="gmall_product: schema" type="76f4a085:MysqlImplModel$Schema" />
+        <item name="tables" type="d4e8921:DatabaseStructure$FamilyGroup" />
+        <item name="sku_sale_attr_value: table" type="285a2a93:MysqlImplModel$Table" />
+      </path>
+      <path>
+        <item name="Database" type="3277223f:DatabaseStructure$DbRootGroup" />
+        <item name="@gmall" type="feb32156:DbDataSourceImpl" />
+        <item name="schemas" type="d4e8921:DatabaseStructure$FamilyGroup" />
+        <item name="gmall_product: schema" type="76f4a085:MysqlImplModel$Schema" />
+        <item name="tables" type="d4e8921:DatabaseStructure$FamilyGroup" />
+        <item name="spu_sale_attr_value: table" type="285a2a93:MysqlImplModel$Table" />
+      </path>
+    </expand>
+    <select />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Mybatis Mapper" />
+        <option value="Class" />
+        <option value="Interface" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="dev" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="ROOT_SYNC" value="DONT_SYNC" />
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="localRepository" value="D:\develop_tools\maven\apache-maven-3.6.1\repository" />
+        <option name="mavenHome" value="D:/develop_tools/maven/apache-maven-3.6.1" />
+        <option name="userSettingsFile" value="D:\develop_tools\maven\apache-maven-3.6.1\conf\settings.xml" />
+      </MavenGeneralSettings>
+    </option>
+    <option name="importingSettings">
+      <MavenImportingSettings>
+        <option name="downloadAnnotationsAutomatically" value="true" />
+        <option name="downloadDocsAutomatically" value="true" />
+        <option name="downloadSourcesAutomatically" value="true" />
+        <option name="importAutomatically" value="true" />
+        <option name="jdkForImporter" value="1.8" />
+        <option name="vmOptionsForImporter" value="-Xmx768m" />
+      </MavenImportingSettings>
+    </option>
+  </component>
+  <component name="MavenRunner">
+    <option name="jreName" value="1.8" />
+  </component>
+  <component name="ProjectId" id="1w3fuIsnKxIqpBpEO2qCIg9IYfb" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+    <option name="showVisibilityIcons" value="true" />
+  </component>
+  <component name="PropertiesComponent">
+    <property name="ASKED_ADD_EXTERNAL_FILES" value="true" />
+    <property name="DatabaseDriversLRU" value="mysql" />
+    <property name="ExpandSpringBootJavaOptionsPanel" value="true" />
+    <property name="RequestMappingsPanelOrder0" value="0" />
+    <property name="RequestMappingsPanelOrder1" value="1" />
+    <property name="RequestMappingsPanelWidth0" value="75" />
+    <property name="RequestMappingsPanelWidth1" value="75" />
+    <property name="RunOnceActivity.ShowReadmeOnStart" value="true" />
+    <property name="WebServerToolWindowFactoryState" value="false" />
+    <property name="aspect.path.notification.shown" value="true" />
+    <property name="jdk.selected.JAVA_MODULE" value="1.8" />
+    <property name="last_opened_file_path" value="$PROJECT_DIR$" />
+    <property name="project.structure.last.edited" value="Problems" />
+    <property name="project.structure.proportion" value="0.15" />
+    <property name="project.structure.side.proportion" value="0.2" />
+    <property name="restartRequiresConfirmation" value="false" />
+    <property name="settings.editor.selected.configurable" value="preferences.lookFeel" />
+  </component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="F:\project\gamll-parent\service\service-product\src\main\resources\mapper" />
+    </key>
+    <key name="CreateClassDialog.RecentsKey">
+      <recent name="com.atguigu.gmall.product.mapper" />
+    </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="com.atguigu.gmall.product.service.impl" />
+      <recent name="com.atguigu.gmall.product.service" />
+      <recent name="com.atguigu.gmall.product.controller" />
+      <recent name="com.atguigu.gmall.model.product" />
+    </key>
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="F:\project\gamll-parent\service\service-product\src\main\java\com\atguigu\gmall\product\controller" />
+      <recent name="F:\project\gamll-parent\service\service-product\src\main\resources\mapper" />
+      <recent name="F:\project\gamll-parent\service\service-product\src\main\java\com\atguigu\gmall\product\service\impl" />
+      <recent name="F:\project\gamll-parent\service\service-product\src\main\java\com\atguigu\gmall\product\service" />
+      <recent name="F:\project\gamll-parent\service\service-product\src\main\java\com\atguigu\gmall\product\mapper" />
+    </key>
+  </component>
+  <component name="RunDashboard">
+    <option name="configurationTypes">
+      <set>
+        <option value="SpringBootApplicationConfigurationType" />
+      </set>
+    </option>
+  </component>
+  <component name="RunManager" selected="Spring Boot.ProductApplication">
+    <configuration name="CodeGenerator" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.atguigu.gmall.CodeGenerator" />
+      <module name="code-generator" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.atguigu.gmall.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="UploadTest" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.atguigu.gmall.UploadTest" />
+      <module name="service-product" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.atguigu.gmall.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="CompoundRunConfigurationType">
+      <toRun name="ApiGatewayApplication" type="SpringBootApplicationConfigurationType" />
+      <toRun name="ProductApplication" type="SpringBootApplicationConfigurationType" />
+      <method v="2" />
+    </configuration>
+    <configuration name="gmall" type="CompoundRunConfigurationType">
+      <toRun name="ApiGatewayApplication" type="SpringBootApplicationConfigurationType" />
+      <toRun name="ProductApplication" type="SpringBootApplicationConfigurationType" />
+      <method v="2" />
+    </configuration>
+    <configuration name="MinioTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="service-product" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.atguigu.gmall.product.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.atguigu.gmall.product" />
+      <option name="MAIN_CLASS_NAME" value="com.atguigu.gmall.product.MinioTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="MinioTest.upload" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="service-product" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.atguigu.gmall.product.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.atguigu.gmall.product" />
+      <option name="MAIN_CLASS_NAME" value="com.atguigu.gmall.product.MinioTest" />
+      <option name="METHOD_NAME" value="upload" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ApiGatewayApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <module name="api-gateway" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.atguigu.gamll.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.atguigu.gamll.ApiGatewayApplication" />
+      <option name="VM_PARAMETERS" value="-Xmx256m -Xms128m" />
+      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
+      <option name="ALTERNATIVE_JRE_PATH" value="1.8" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ApiGatewayApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <module name="api-gateway" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.atguigu.gamll.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.atguigu.gamll.ApiGatewayApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ProductApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="service-product" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.atguigu.gmall.product.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.atguigu.gmall.product.ProductApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <list>
+      <item itemvalue="Application.CodeGenerator" />
+      <item itemvalue="Application.UploadTest" />
+      <item itemvalue="Compound.gmall" />
+      <item itemvalue="JUnit.MinioTest.upload" />
+      <item itemvalue="JUnit.MinioTest" />
+      <item itemvalue="Spring Boot.ApiGatewayApplication" />
+      <item itemvalue="Spring Boot.ProductApplication" />
+    </list>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.MinioTest" />
+        <item itemvalue="JUnit.MinioTest.upload" />
+        <item itemvalue="Application.UploadTest" />
+        <item itemvalue="Application.CodeGenerator" />
+        <item itemvalue="JUnit.MinioTest" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="ServiceViewManager">
+    <option name="viewStates">
+      <list>
+        <serviceView>
+          <option name="contentProportion" value="0.25956285" />
+          <treeState>
+            <expand>
+              <path>
+                <item name="services root" type="e789fda9:ObjectUtils$Sentinel" />
+                <item name="Spring Boot" type="7427dc5b:ServiceModel$ServiceGroupNode" />
+              </path>
+              <path>
+                <item name="services root" type="e789fda9:ObjectUtils$Sentinel" />
+                <item name="Spring Boot" type="7427dc5b:ServiceModel$ServiceGroupNode" />
+                <item name="Running" type="7427dc5b:ServiceModel$ServiceGroupNode" />
+              </path>
+              <path>
+                <item name="services root" type="e789fda9:ObjectUtils$Sentinel" />
+                <item name="@gmall: root" type="7427dc5b:ServiceModel$ServiceGroupNode" />
+              </path>
+              <path>
+                <item name="services root" type="e789fda9:ObjectUtils$Sentinel" />
+                <item name="@gmall: root" type="7427dc5b:ServiceModel$ServiceGroupNode" />
+                <item name="com.intellij.database.console.session.MessageBusSession@717a9b3d" type="9fbbdea:ServiceModel$ServiceNode" />
+              </path>
+              <path>
+                <item name="services root" type="e789fda9:ObjectUtils$Sentinel" />
+                <item name="@gmall: root" type="7427dc5b:ServiceModel$ServiceGroupNode" />
+                <item name="com.intellij.database.console.session.MessageBusSession@5e9221c3" type="9fbbdea:ServiceModel$ServiceNode" />
+              </path>
+              <path>
+                <item name="services root" type="e789fda9:ObjectUtils$Sentinel" />
+                <item name="@gmall: root" type="7427dc5b:ServiceModel$ServiceGroupNode" />
+                <item name="com.intellij.database.console.session.MessageBusSession@34ae39b4" type="9fbbdea:ServiceModel$ServiceNode" />
+              </path>
+            </expand>
+            <select />
+          </treeState>
+        </serviceView>
+      </list>
+    </option>
+  </component>
+  <component name="SvnConfiguration">
+    <configuration />
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="a283cca4-db9a-463b-82c1-cb578018ca1b" name="Default Changelist" comment="" />
+      <created>1627692413635</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1627692413635</updated>
+      <workItem from="1627692414891" duration="2226000" />
+      <workItem from="1627694676377" duration="12754000" />
+      <workItem from="1627833188551" duration="5789000" />
+      <workItem from="1627883191276" duration="5696000" />
+      <workItem from="1627997844575" duration="16374000" />
+      <workItem from="1628395159319" duration="6396000" />
+      <workItem from="1628415797242" duration="25478000" />
+      <workItem from="1628533864041" duration="48728000" />
+      <workItem from="1628820342298" duration="640000" />
+      <workItem from="1628822731316" duration="5333000" />
+      <workItem from="1628839446402" duration="5213000" />
+      <workItem from="1628848017809" duration="15816000" />
+      <workItem from="1628947692385" duration="1794000" />
+      <workItem from="1628950362564" duration="4296000" />
+      <workItem from="1629004034629" duration="54264000" />
+    </task>
+    <task id="LOCAL-00001" summary="前后联调完成&amp;1，2，3级分类完成">
+      <created>1628527671874</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1628527671875</updated>
+    </task>
+    <task id="LOCAL-00002" summary="品牌列表查询和上传">
+      <created>1628815171801</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1628815171801</updated>
+    </task>
+    <task id="LOCAL-00003" summary="自动生成">
+      <created>1628838910326</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1628838910326</updated>
+    </task>
+    <task id="LOCAL-00004" summary="pom">
+      <created>1628840268664</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1628840268664</updated>
+    </task>
+    <task id="LOCAL-00005" summary="自动生成pom">
+      <created>1628841340994</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1628841340994</updated>
+    </task>
+    <task id="LOCAL-00006" summary="自动生成pom">
+      <created>1628842264173</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1628842264173</updated>
+    </task>
+    <task id="LOCAL-00007" summary="自动生成pom">
+      <created>1628842957112</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1628842957112</updated>
+    </task>
+    <task id="LOCAL-00008" summary="完善商品的spu保存，sku的保存，商品的上架，下架功能">
+      <created>1629217471552</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1629217471552</updated>
+    </task>
+    <task id="LOCAL-00009" summary="完善商品的spu保存，sku的保存，商品的上架，下架功能">
+      <created>1629221629435</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1629221629435</updated>
+    </task>
+    <option name="localTasksCounter" value="10" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="1" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="1">
+          <value>
+            <State>
+              <option name="SHOW_ONLY_AFFECTED_CHANGES" value="true" />
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="HEAD" />
+                      </list>
+                    </value>
+                  </entry>
+                  <entry key="roots">
+                    <value>
+                      <list>
+                        <option value="$PROJECT_DIR$" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
+          </value>
+        </entry>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="COLUMN_ORDER" />
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
+    <option name="OPEN_TABS">
+      <set>
+        <option value="1" />
+      </set>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <option name="ADD_EXTERNAL_FILES_SILENTLY" value="true" />
+    <MESSAGE value="前后联调完成&amp;1，2，3级分类完成" />
+    <MESSAGE value="品牌列表查询和上传" />
+    <MESSAGE value="自动生成" />
+    <MESSAGE value="pom" />
+    <MESSAGE value="自动生成pom" />
+    <MESSAGE value="完善商品的spu保存，sku的保存，商品的上架，下架功能" />
+    <option name="LAST_COMMIT_MESSAGE" value="完善商品的spu保存，sku的保存，商品的上架，下架功能" />
+  </component>
+  <component name="WindowStateProjectService">
+    <state x="361" y="73" key="#New_CloudFoundry_Connection" timestamp="1627837074084">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state x="361" y="73" key="#New_CloudFoundry_Connection/0.0.1536.824@0.0.1536.824" timestamp="1627837074084" />
+    <state x="361" y="70" key="#Notifications" timestamp="1629220034796">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state x="361" y="70" key="#Notifications/0.0.1536.824@0.0.1536.824" timestamp="1629220034796" />
+    <state x="361" y="73" key="#Project_Structure" timestamp="1628780139609">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state x="361" y="73" key="#Project_Structure/0.0.1536.824@0.0.1536.824" timestamp="1628780139609" />
+    <state x="361" y="70" key="#com.intellij.execution.impl.EditConfigurationsDialog" timestamp="1629005363322">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state x="361" y="70" key="#com.intellij.execution.impl.EditConfigurationsDialog/0.0.1536.824@0.0.1536.824" timestamp="1629005363322" />
+    <state x="944" y="244" key="#com.intellij.fileTypes.FileTypeChooser" timestamp="1628152382075">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state x="944" y="244" key="#com.intellij.fileTypes.FileTypeChooser/0.0.1536.824@0.0.1536.824" timestamp="1628152382075" />
+    <state x="988" y="132" key="#com.intellij.ide.util.MemberChooser" timestamp="1629215920145">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state x="988" y="132" key="#com.intellij.ide.util.MemberChooser/0.0.1536.824@0.0.1536.824" timestamp="1629215920145" />
+    <state x="304" y="336" key="#com.intellij.refactoring.move.MoveHandler.SelectRefactoringDialog" timestamp="1628810788617">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state x="304" y="336" key="#com.intellij.refactoring.move.MoveHandler.SelectRefactoringDialog/0.0.1536.824@0.0.1536.824" timestamp="1628810788617" />
+    <state x="508" y="269" width="519" height="296" key="#com.intellij.refactoring.move.moveClassesOrPackages.MoveClassesOrPackagesDialog.classes" timestamp="1628811237297">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state x="508" y="269" width="519" height="296" key="#com.intellij.refactoring.move.moveClassesOrPackages.MoveClassesOrPackagesDialog.classes/0.0.1536.824@0.0.1536.824" timestamp="1628811237297" />
+    <state x="470" y="7" key="CommitChangelistDialog2" timestamp="1629221628850">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state x="470" y="7" key="CommitChangelistDialog2/0.0.1536.824@0.0.1536.824" timestamp="1629221628850" />
+    <state x="93" y="93" width="1350" height="638" key="DiffContextDialog" timestamp="1628841611825">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state x="93" y="93" width="1350" height="638" key="DiffContextDialog/0.0.1536.824@0.0.1536.824" timestamp="1628841611825" />
+    <state x="760" y="113" key="FileChooserDialogImpl" timestamp="1628822929037">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state x="760" y="113" key="FileChooserDialogImpl/0.0.1536.824@0.0.1536.824" timestamp="1628822929037" />
+    <state x="1181" y="359" key="Gitee.ShareDialog" timestamp="1629219722009">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state x="1181" y="359" key="Gitee.ShareDialog/0.0.1536.824@0.0.1536.824" timestamp="1629219722009" />
+    <state x="472" y="128" key="Gitee.UntrackedFilesDialog" timestamp="1627819487668">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state x="472" y="128" key="Gitee.UntrackedFilesDialog/0.0.1536.824@0.0.1536.824" timestamp="1627819487668" />
+    <state x="624" y="301" key="Github.ShareDialog" timestamp="1629219759977">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state x="624" y="301" key="Github.ShareDialog/0.0.1536.824@0.0.1536.824" timestamp="1629219759977" />
+    <state width="1083" height="313" key="GridCell.Tab.0.bottom" timestamp="1629217332783">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state width="1083" height="313" key="GridCell.Tab.0.bottom/0.0.1536.824@0.0.1536.824" timestamp="1629217332783" />
+    <state width="1083" height="313" key="GridCell.Tab.0.center" timestamp="1629217332782">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state width="1083" height="313" key="GridCell.Tab.0.center/0.0.1536.824@0.0.1536.824" timestamp="1629217332782" />
+    <state width="1083" height="313" key="GridCell.Tab.0.left" timestamp="1629217332782">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state width="1083" height="313" key="GridCell.Tab.0.left/0.0.1536.824@0.0.1536.824" timestamp="1629217332782" />
+    <state width="1083" height="313" key="GridCell.Tab.0.right" timestamp="1629217332782">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state width="1083" height="313" key="GridCell.Tab.0.right/0.0.1536.824@0.0.1536.824" timestamp="1629217332782" />
+    <state width="1083" height="313" key="GridCell.Tab.1.bottom" timestamp="1629217332783">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state width="1083" height="313" key="GridCell.Tab.1.bottom/0.0.1536.824@0.0.1536.824" timestamp="1629217332783" />
+    <state width="1083" height="313" key="GridCell.Tab.1.center" timestamp="1629217332783">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state width="1083" height="313" key="GridCell.Tab.1.center/0.0.1536.824@0.0.1536.824" timestamp="1629217332783" />
+    <state width="1083" height="313" key="GridCell.Tab.1.left" timestamp="1629217332783">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state width="1083" height="313" key="GridCell.Tab.1.left/0.0.1536.824@0.0.1536.824" timestamp="1629217332783" />
+    <state width="1083" height="313" key="GridCell.Tab.1.right" timestamp="1629217332783">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state width="1083" height="313" key="GridCell.Tab.1.right/0.0.1536.824@0.0.1536.824" timestamp="1629217332783" />
+    <state width="236" height="499" key="HiddenNamespacesPopup" timestamp="1629005474701">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state width="236" height="499" key="HiddenNamespacesPopup/0.0.1536.824@0.0.1536.824" timestamp="1629005474701" />
+    <state x="147" y="65" key="MergeDialog" timestamp="1628842193731">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state x="147" y="65" key="MergeDialog/0.0.1536.824@0.0.1536.824" timestamp="1628842193731" />
+    <state x="476" y="127" key="MultipleFileMergeDialog" timestamp="1628842193741">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state x="476" y="127" key="MultipleFileMergeDialog/0.0.1536.824@0.0.1536.824" timestamp="1628842193741" />
+    <state x="474" y="0" key="SettingsEditor" timestamp="1629220149744">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state x="474" y="0" key="SettingsEditor/0.0.1536.824@0.0.1536.824" timestamp="1629220149744" />
+    <state x="361" y="148" key="Vcs.Push.Dialog.v2" timestamp="1629222080424">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state x="361" y="148" key="Vcs.Push.Dialog.v2/0.0.1536.824@0.0.1536.824" timestamp="1629222080424" />
+    <state x="454" y="239" key="com.intellij.ide.util.TipDialog" timestamp="1629004080108">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state x="454" y="239" key="com.intellij.ide.util.TipDialog/0.0.1536.824@0.0.1536.824" timestamp="1629004080108" />
+    <state x="501" y="128" key="com.intellij.testIntegration.createTest.CreateTestDialog" timestamp="1627865287983">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state x="501" y="128" key="com.intellij.testIntegration.createTest.CreateTestDialog/0.0.1536.824@0.0.1536.824" timestamp="1627865287983" />
+    <state x="899" y="80" width="637" height="741" key="find.popup" timestamp="1627836612678">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state x="899" y="80" width="637" height="741" key="find.popup/0.0.1536.824@0.0.1536.824" timestamp="1627836612678" />
+    <state x="518" y="123" key="git4idea.branch.GitSmartOperationDialog" timestamp="1629221478786">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state x="518" y="123" key="git4idea.branch.GitSmartOperationDialog/0.0.1536.824@0.0.1536.824" timestamp="1629221478786" />
+    <state x="546" y="202" key="git4idea.merge.GitMergeDialog" timestamp="1629220215499">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state x="546" y="202" key="git4idea.merge.GitMergeDialog/0.0.1536.824@0.0.1536.824" timestamp="1629220215499" />
+    <state x="445" y="202" key="git4idea.merge.GitPullDialog" timestamp="1629220954195">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state x="445" y="202" key="git4idea.merge.GitPullDialog/0.0.1536.824@0.0.1536.824" timestamp="1629220954195" />
+    <state x="574" y="305" key="git4idea.ui.GitResetDialog" timestamp="1629221419497">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state x="574" y="305" key="git4idea.ui.GitResetDialog/0.0.1536.824@0.0.1536.824" timestamp="1629221419497" />
+    <state x="356" y="123" key="new project wizard" timestamp="1628687286294">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state x="356" y="123" key="new project wizard/0.0.1536.824@0.0.1536.824" timestamp="1628687286294" />
+    <state x="511" y="42" key="refactoring.ChangeSignatureDialog" timestamp="1628521971330">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state x="511" y="42" key="refactoring.ChangeSignatureDialog/0.0.1536.824@0.0.1536.824" timestamp="1628521971330" />
+    <state x="431" y="145" width="672" height="678" key="search.everywhere.popup" timestamp="1628664035677">
+      <screen x="0" y="0" width="1536" height="824" />
+    </state>
+    <state x="431" y="145" width="672" height="678" key="search.everywhere.popup/0.0.1536.824@0.0.1536.824" timestamp="1628664035677" />
+  </component>
+</project>
